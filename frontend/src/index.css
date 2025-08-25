@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+@import "tailwindcss";
+
+/* Dark mode variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme customization */
+@theme {
+  --font-sans: "Manrope", sans-serif;
+  --color-primary: #5044E5;
+  --font-weight-normal: 500;
+}
+
+/* Apply default font to everything */
+* {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-normal);
+  cursor: none;
+}
